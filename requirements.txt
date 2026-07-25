@@ -1,0 +1,14 @@
+# Core Dependencies
+torch
+transformers
+accelerate
+datasets
+
+# Utilities & Database
+pandas
+sqlalchemy
+sqlglot
+python-dotenv
+
+# Web / UI (optional)
+streamlit

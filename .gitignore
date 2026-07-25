@@ -1,0 +1,36 @@
+# Environment variables
+.env
+
+# Python & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# IDEs & Editors
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Large dataset files — too big for GitHub (generate locally with prepare_data.py)
+data/train.jsonl
+data/val.jsonl
+data/test.jsonl
+
+# Model outputs & training checkpoints
+outputs/
+gemma-sql-copilot-lora/
+gemma-sql-copilot-merged/
+*.zip
+
+# Hugging Face cache
+.cache/
